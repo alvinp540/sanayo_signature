@@ -1,0 +1,48 @@
+:root {
+  /* ---- Color tokens: lilac-pink & gold, "Sanayo" palette ---- */
+  --color-bg: #FDF6F2;          /* warm blush base */
+  --color-surface: #FFFFFF;     /* card surfaces */
+  --color-lilac: #F3D9E5;       /* soft lilac-pink, section tint */
+  --color-orchid: #C98BB9;      /* mid accent, hovers */
+  --color-mauve: #8B5A8C;       /* deep mauve, headings/contrast */
+  --color-gold: #D4AF6A;        /* signature gold accent */
+  --color-gold-deep: #B6893E;   /* gold hover/active */
+  --color-ink: #2B1F2B;         /* near-black plum, body text */
+  --color-ink-soft: #6E5F6E;    /* secondary text */
+  --color-line: #EAD9E3;        /* hairline borders */
+  --color-success: #5C8A6B;
+  --color-overlay: rgba(43, 31, 43, 0.55);
+
+  /* ---- Type tokens ---- */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --fs-hero: clamp(2.75rem, 6vw, 5rem);
+  --fs-h1: clamp(2.1rem, 4vw, 3.25rem);
+  --fs-h2: clamp(1.6rem, 3vw, 2.25rem);
+  --fs-h3: 1.25rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.78rem;
+
+  /* ---- Spacing scale ---- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+  --space-2xl: 7.5rem;
+
+  /* ---- Misc ---- */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+  --shadow-soft: 0 10px 30px -12px rgba(139, 90, 140, 0.25);
+  --shadow-card: 0 4px 18px -6px rgba(139, 90, 140, 0.18);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --max-width: 1240px;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Brand stays light/boutique regardless of system theme; intentional choice. */
+}
